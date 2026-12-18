@@ -14,7 +14,7 @@ A reusable **GitHub Copilot custom agent** for turning natural-language game ide
 1. Extract this ZIP to a normal folder, such as `Documents\GameForge-AI-Agent-Kit`.
 2. Double-click **`Install-GameForge.bat`**.
 3. The installer copies `gameforge.agent.md` to `%USERPROFILE%\.copilot\agents\gameforge.agent.md`.
-4. Reload VS Code (or close and reopen Copilot Chat). In Copilot Chat, open the agent picker and select **GameForge**.
+4. Reload VS Code (OR close) In VS Code Where it says chat, (below Agent) add Gameforge file.
 5. Start a new chat with GameForge and describe the game you want to create.
 
 The package also includes the workspace agent at `.github/agents/gameforge.agent.md`. To use it only in one repository, copy that file into the repository's `.github\agents\` folder instead of installing it globally.
