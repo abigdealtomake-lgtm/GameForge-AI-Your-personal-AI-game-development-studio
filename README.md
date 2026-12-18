@@ -62,3 +62,5 @@ Some engines require their editor, SDKs, export templates, or runtime components
 ## Compatibility
 
 The custom-agent profile follows the Markdown + YAML-frontmatter convention used by GitHub Copilot custom agents. VS Code supports workspace agents under `.github/agents/` and user-level Copilot agents under `%USERPROFILE%\.copilot\agents\`. Other Copilot surfaces may have different profile locations or capability support; consult the documentation for your exact IDE.
+
+Install Python, C# extension on vs code for more compatibility with Agent. 
